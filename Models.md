@@ -20,10 +20,25 @@
 ### data:
     * ships
 ### behaviors:
-    *addShip()
-    *isAnyShipHit()
-    *hasAnyActiveShip()
-    *getActiveShipsCount()
-    *updateShipStatus()
+    * addShip()
+    * isAnyShipHit()
+    * hasAnyActiveShip()
+    * getActiveShipsCount()
+    * updateShipStatus()
 
+## 4. PLAYER
+### data:
+    * fleet
+    * shots
+### behaviours:
+    * addShip()
+    * hasWon()
+
+## 5. GAME
+### data:
+    * players
+    * current player
+### behaviours:
+    * addPlayer()
+    * getPlayerCount()
 
