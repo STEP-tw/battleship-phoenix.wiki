@@ -3,3 +3,4 @@
 * [Contributors](Contributors)
 * [Mockup](Mockup)
 * [Style](Style)
+* [How to play](how to play)
