@@ -1,2 +1,2 @@
-!(images/phoenix.jpg)
+![](images/phoenix.jpg)
 
