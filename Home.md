@@ -1,3 +1,3 @@
 ## Welcome to the battleship-phoenix!
-[Guidelines](Guidelines)
-[Style](Style)
+* [Guidelines](Guidelines) 
+* [Style](Style)
