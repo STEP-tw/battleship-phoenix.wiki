@@ -1,1 +1,1 @@
-## Welcome to the battleship-phoenix wiki!
+## Welcome to the battleship-phoenix!
