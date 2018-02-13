@@ -15,5 +15,15 @@
     * getHealth()
     * hasSunk()
     * recordDamagePosition()
-     
+
+## 3. FLEET
+### data:
+    * ships
+### behaviors:
+    *addShip()
+    *isAnyShipHit()
+    *hasAnyActiveShip()
+    *getActiveShipsCount()
+    *updateShipStatus()
+
 
