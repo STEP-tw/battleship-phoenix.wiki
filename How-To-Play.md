@@ -1,7 +1,8 @@
-# Objective
+# Battleship
+## Objective
  *  **Be the first to sink all five of your opponent's ships.**
 
-# Contents
+## Contents
 * Ocean grid  
 * Target grid
 * Ships
@@ -11,7 +12,7 @@
      4. Submarine,  with three holes
      5. Destroyer,  with two holes
 
-# Setting Up the Board Game
+## Setting Up the Board Game
  
 Each player receives a game board with two grids, one of each type of ship.Each opponent secretly positions his own five ships on the ocean grid .
 1. Each ship must be placed horizontally or vertically—not diagonally—across grid spaces.
@@ -19,7 +20,7 @@ Each player receives a game board with two grids, one of each type of ship.Each 
 3. Ships can touch each other, but they can't occupy the same grid space.
 4. You cannot change the position of the ships after the game begins.
 
-# Basic Gameplay
+## Basic Gameplay
 Players take turns to attack enemy ships.
 
 On your turn, Hit on a position of your opponent's target grid where you suspect the ship. If there will be a ship that position will be marked as hit and if there is no ship on that position it will be marked as miss.
