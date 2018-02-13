@@ -1,5 +1,5 @@
 **Contributors**
-* Shridev
+* Sridev
 * Nitesh
 * Teja
 * Arvind
