@@ -1,1 +1,1 @@
-[home](Home)
+1. [Home](Home)
