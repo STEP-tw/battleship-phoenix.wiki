@@ -1,2 +1,2 @@
 1. [Home](Home)
-2. [Game Flow Diagram](Game Flow)
+2. [How To Play](How To Play)
