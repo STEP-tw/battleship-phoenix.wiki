@@ -14,7 +14,6 @@ license.
 * [No trailing whitespace](#no-trailing-whitespace)
 * [Use Semicolons](#use-semicolons)
 * [80 characters per line](#80-characters-per-line)
-* [Use single quotes](#use-single-quotes)
 * [Opening braces go on the same line](#opening-braces-go-on-the-same-line)
 * [String interpolation](#String-interpolation)
 
@@ -82,22 +81,6 @@ cheap syntactic pleasures.
 Limit your lines to 80 characters. Yes, screens have gotten much bigger over the
 last few years, but your brain has not. Use the additional room for split screen,
 your editor supports that, right?
-
-### Use single quotes
-
-Use single quotes, unless you are writing JSON.
-
-*Right:*
-
-```js
-let foo = 'bar';
-```
-
-*Wrong:*
-
-```js
-let foo = "bar";
-```
 
 ### Opening braces go on the same line
 
