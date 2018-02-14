@@ -1,5 +1,3 @@
 # BATTLESHIP
 
-***
-
 -By Phoenix
