@@ -16,6 +16,7 @@
 # Setting Up the Board Game
 
 Each player receives a game board with two grids, one of each type of ship.Each opponent secretly positions his own five ships on the ocean grid.
+
 <img src="images/s1.png" width="38%">
 1. Each ship must be placed horizontally or vertically—not diagonally—across grid spaces.
 2. The ships can't hang off the grid.
