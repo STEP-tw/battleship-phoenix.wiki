@@ -1,1 +1,1 @@
-[How To Play](How To Play)
+[How To Play](how to play)
