@@ -10,6 +10,8 @@
      3. Cruiser,  with three holes
      4. Submarine,  with three holes
      5. Destroyer,  with two holes
+   
+    
 
 # Setting Up the Board Game
 
