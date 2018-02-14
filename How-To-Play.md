@@ -5,13 +5,13 @@
 * Ocean grid  
 * Target grid
 * Ships
-     1. Carrier, with five holes
+     1. carrier, with five holes
      2. Battleship,  with four holes
      3. Cruiser,  with three holes
      4. Submarine,  with three holes
      5. Destroyer,  with two holes
-   
-    
+
+     ![](images/allShips.jpg)
 
 # Setting Up the Board Game
 
