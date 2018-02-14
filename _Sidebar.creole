@@ -1,3 +1,10 @@
 
 #[[How To Play|How To Play]]
 #[[Game Flow|Game Flow]]
+#[[User Journey|User Journey]]
+#[[Mockup|Mockup]]
+#[[Models|Models]]
+#[[Guide|Guidelines]]
+#[[Style Guide|Style]]
+#[[Contributors|contributors]]
+
