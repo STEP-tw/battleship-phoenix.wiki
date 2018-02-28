@@ -44,7 +44,6 @@
      Settings (Beta feature):
 
           1. Music controls.
-          2. Change Language.
 
 ## Dropped Features
 
