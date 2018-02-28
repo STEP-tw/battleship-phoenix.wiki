@@ -67,3 +67,5 @@
 
      On double clicking the ships for repositioning
      the becomes rotatable and repositionable both.
+
+## 
