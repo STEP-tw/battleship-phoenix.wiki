@@ -68,4 +68,4 @@
      On double clicking the ships for repositioning
      the becomes rotatable and repositionable both.
 
-## 
+## [Game Instructions](https://github.com/STEP-tw/battleship-phoenix/wiki/How-To-Play)
