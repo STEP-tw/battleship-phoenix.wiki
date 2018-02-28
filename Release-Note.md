@@ -1,4 +1,4 @@
-# BATTLESHIP  (28th Feb 2018)
+# BATTLESHIP (v1.0.0)  (28th Feb 2018)
 
 ## Introduction
 
