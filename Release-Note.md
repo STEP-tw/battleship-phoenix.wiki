@@ -2,17 +2,15 @@
 
 ## Introduction
 
-    Battleship is a guessing game for two players.
-    It is played on ruled grids on which the
-    players' fleets of ships are marked. The
-    locations of the fleet are concealed from
-    the other player.
+    Battleship is a guessing game for two players.It is played on ruled grids on which the players' fleets of 
+    ships are marked. The locations of the fleet are concealed from the other player.
 
 ## Features
 
      Views Home page with following options:
           1. Play now
           2. Settings
+          3. About game
 
      Host and Join Game:
           1. Host a game.
@@ -38,8 +36,8 @@
 
      End Game:
 
-          1. Displaing Won when Opponent's all Ship are sunk.
-          2. Displaing Lost when User's all Ship are sunk.
+          1. Displaying Won when Opponent's all Ship are sunk.
+          2. Displaying Lost when User's all Ship are sunk.
 
      Settings (Beta feature):
 
@@ -48,7 +46,6 @@
 
 ## Known Issues, Limitations & Restrictions
 
-     If two users hit the home page at a time
-     both are seeing host game option.
+     * If two users hit the home page at same time both are seeing host game option.
 
 ## [Game Instructions](https://github.com/STEP-tw/battleship-phoenix/wiki/How-To-Play)
