@@ -45,19 +45,6 @@
 
           1. Music controls.
 
-## Dropped Features
-
-     Multiple Games running at a time.
-     View all Hosted Games.
-
-
-## Fixed Issues
-
-    1. Ready button should be shown after all the ships are placed.
-    2. Hit and Miss dots  should be of same size.
-    3. Remove alphabet  (‘x’) from  close button.
-    4. About game background theme should match the game theme.
-    5. Consistent theme for titles and buttons.
 
 ## Known Issues, Limitations & Restrictions
 
