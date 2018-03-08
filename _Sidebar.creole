@@ -8,5 +8,5 @@
 #[[Guide|Guidelines]]
 #[[Style Guide|Style]]
 #[[Contributors|contributors]]
-#[[Release Notes|Release Notes]]
+#[[Release Notes|Release Note]]
 
