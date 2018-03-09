@@ -11,19 +11,21 @@
 
 <img src="images/targetGrid.png" width="30%" height="30%">
 
-* Ships
+## Ships
 
-      1. Carrier, with size five 
+    1. Carrier, with size five 
 
 <img src="images/carrierShip.png" width="20%" height="40px">
----------
+
+
 
 <img src="images/carrier.png" width="20%" height="20%">
      
     2. Battleship, with size four 
 
 <img src="images/battleship@.png" width="15%" height="40px">
----------
+
+
 
 <img src="images/battleship.png" width="20%" height="20%">
 
@@ -31,14 +33,16 @@
     3. Cruiser, with size three 
 
 <img src="images/cruiser@.png" width="10%" height="40px">
----------
+
+
 
 <img src="images/cruiser.png" width="20%" height="20%">
     
     4. Submarine, with size three 
 
 <img src="images/cruiser@.png" width="10%" height="40px">
----------
+
+
 
 
 <img src="images/submarine.png" width="20%" height="20%">
@@ -46,7 +50,8 @@
     5. Destroyer, with size two 
 
 <img src="images/destroyer@.png" width="8%" height="40px">
----------
+
+
 
 <img src="images/destroyer.png" width="20%" height="20%">     
 
